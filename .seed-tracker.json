@@ -222,9 +222,9 @@
       "folderPath": "Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides",
       "lastSolvedAt": "2026-12-19T11:40:17.016Z"
     },
-    "Q0.76": {
-      "questionId": "Q0.76",
-      "title": "Consecutive Number Triangle Pattern",
+    "Q0.77": {
+      "questionId": "Q0.77",
+      "title": "Reverse Number Triangle Pattern",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -232,10 +232,10 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
-      "lastSolvedAt": "2026-12-23T01:52:18.810Z"
+      "folderPath": "Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-23T01:52:20.119Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-23T01:52:18.810Z"
+  "lastSynced": "2026-12-23T01:52:20.119Z"
 }
