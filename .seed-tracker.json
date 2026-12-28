@@ -247,8 +247,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.152-average-of-array-elements",
       "lastSolvedAt": "2026-12-24T01:33:04.035Z"
+    },
+    "Q0.177": {
+      "questionId": "Q0.177",
+      "title": "Print First and Last Digits of a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number",
+      "lastSolvedAt": "2026-12-28T04:23:55.791Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-24T01:33:04.035Z"
+  "lastSynced": "2026-12-28T04:23:55.791Z"
 }
